@@ -1,0 +1,17 @@
+{
+  "name": "rag-qa-pgvector",
+  "version": "1.0.0",
+  "description": "A small, honest RAG document Q&A retrieval service with a real in-memory cosine-similarity vector store (tested) and a pgvector-backed store (real code, untested without a live Postgres+pgvector instance).",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/"
+  },
+  "license": "MIT",
+  "author": "ShockRock2004",
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
