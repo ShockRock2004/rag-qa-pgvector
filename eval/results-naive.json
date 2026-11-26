@@ -1,0 +1,400 @@
+{
+  "summary": {
+    "mode": "naive",
+    "settings": {
+      "embed_model": "models/instructor-xl",
+      "llm_model": "gemma3:4b",
+      "chunk_size": 800,
+      "chunk_overlap": 120,
+      "top_k": 4,
+      "min_score": 0.58
+    },
+    "retrieval_recall_at_4": "30/30",
+    "answer_accuracy": "30/30",
+    "false_refusals": "0/30",
+    "hallucinations": "2/12",
+    "answered_latency_ms": {
+      "mean": 4231,
+      "p95": 5101
+    },
+    "retrieve_ms_mean": 1635,
+    "top1_score": {
+      "answerable": {
+        "min": 0.621,
+        "max": 0.88
+      },
+      "unanswerable": {
+        "min": 0.6,
+        "max": 0.773
+      }
+    }
+  },
+  "rows": [
+    {
+      "q": "What are the core working hours?",
+      "kind": "answerable",
+      "answer": "According to the Halcyon Robotics Employee Handbook, the core working hours are 11:00 to 16:00 India Standard Time.",
+      "declined": false,
+      "correct": true,
+      "ms": 13540.68970005028,
+      "retrieve_ms": 1390.672400011681
+    },
+    {
+      "q": "When does the evening shift at the Pune plant start and end?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, the evening shift at the Pune plant runs from 14:00 to 22:00 India Standard Time.",
+      "declined": false,
+      "correct": true,
+      "ms": 4498.930000001565,
+      "retrieve_ms": 1768.650299985893
+    },
+    {
+      "q": "What is the overtime rate on Sundays?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, the overtime rate on Sundays is 2 times the normal hourly rate.",
+      "declined": false,
+      "correct": true,
+      "ms": 3370.027899974957,
+      "retrieve_ms": 1496.581600047648
+    },
+    {
+      "q": "How many days of paid annual leave do full-time employees get?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, full-time employees receive 24 days of paid annual leave per calendar year.",
+      "declined": false,
+      "correct": true,
+      "ms": 3986.019799951464,
+      "retrieve_ms": 1886.4530000137165
+    },
+    {
+      "q": "How many unused leave days can be carried forward?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, full-time employees can carry forward up to 8 unused days of paid annual leave into the next year.",
+      "declined": false,
+      "correct": true,
+      "ms": 4003.4433000255376,
+      "retrieve_ms": 1630.2363999420777
+    },
+    {
+      "q": "When is a medical certificate needed for sick leave?",
+      "kind": "answerable",
+      "answer": "According to [1] (employee_handbook.pdf, page 2), sick leave of more than 3 consecutive days requires a medical certificate.",
+      "declined": false,
+      "correct": true,
+      "ms": 4338.244799873792,
+      "retrieve_ms": 1688.235899899155
+    },
+    {
+      "q": "How long is parental leave for the primary caregiver?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook (page 2), parental leave is 26 weeks for the primary caregiver.",
+      "declined": false,
+      "correct": true,
+      "ms": 3489.9407000048086,
+      "retrieve_ms": 1658.9392999885604
+    },
+    {
+      "q": "Which days must everyone be in the office?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, everyone must be in the office on **Tuesdays and Thursdays**.",
+      "declined": false,
+      "correct": true,
+      "ms": 3548.9690999966115,
+      "retrieve_ms": 1569.9040000326931
+    },
+    {
+      "q": "How much is the home-office allowance?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, Halcyon pays a home-office allowance of Rs. 15,000 once, in the first year of employment, for a desk, chair or monitor.",
+      "declined": false,
+      "correct": true,
+      "ms": 4474.678999977186,
+      "retrieve_ms": 1504.0696999058127
+    },
+    {
+      "q": "Within how many days must an expense be claimed?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook (page 4), expenses must be claimed within **30 days** of the expense.",
+      "declined": false,
+      "correct": true,
+      "ms": 3775.514999986626,
+      "retrieve_ms": 1594.7110999841243
+    },
+    {
+      "q": "What is the hotel limit per night on business trips?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, the hotel booking limit is capped at Rs. 7,000 per night.",
+      "declined": false,
+      "correct": true,
+      "ms": 3802.741300081834,
+      "retrieve_ms": 1626.7035000491887
+    },
+    {
+      "q": "What is the notice period for a director after probation?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, the notice period for an employee at the level of director or above after probation is 90 days.",
+      "declined": false,
+      "correct": true,
+      "ms": 4070.162999909371,
+      "retrieve_ms": 1749.3986999616027
+    },
+    {
+      "q": "How long is the probation period?",
+      "kind": "answerable",
+      "answer": "According to the employee handbook, the probation period is 6 months.",
+      "declined": false,
+      "correct": true,
+      "ms": 2686.168499989435,
+      "retrieve_ms": 1344.1696000518277
+    },
+    {
+      "q": "What is the rated payload of the R2?",
+      "kind": "answerable",
+      "answer": "The rated payload of the R2 is 45 kg.",
+      "declined": false,
+      "correct": true,
+      "ms": 3495.7432001829147,
+      "retrieve_ms": 1695.9185000741854
+    },
+    {
+      "q": "How long does the R2 run on one charge?",
+      "kind": "answerable",
+      "answer": "According to the document, the R2 runs for **6.5 hours at its rated payload**.",
+      "declined": false,
+      "correct": true,
+      "ms": 3687.86830001045,
+      "retrieve_ms": 1633.2211000844836
+    },
+    {
+      "q": "How long does it take to charge the R2 from 10% to 90%?",
+      "kind": "answerable",
+      "answer": "According to the provided documents, it takes **90 minutes** to charge the R2 from 10% to 90% on the D2 dock.",
+      "declined": false,
+      "correct": true,
+      "ms": 4573.956699925475,
+      "retrieve_ms": 1926.1285999091342
+    },
+    {
+      "q": "What is the range of the R2 lidar?",
+      "kind": "answerable",
+      "answer": "According to the Halcyon R2 Technical Specification document, the lidar range is 25 meters.",
+      "declined": false,
+      "correct": true,
+      "ms": 3307.166500017047,
+      "retrieve_ms": 1633.661299943924
+    },
+    {
+      "q": "How close must a person be for the R2 to stop completely?",
+      "kind": "answerable",
+      "answer": "According to the provided documentation, the R2 stops completely if a person is within 0.5 metres.",
+      "declined": false,
+      "correct": true,
+      "ms": 4041.336999973282,
+      "retrieve_ms": 1939.6400999976322
+    },
+    {
+      "q": "How many robots can one D2 dock serve?",
+      "kind": "answerable",
+      "answer": "According to the provided context, one D2 dock can serve up to 6 robots in rotation.",
+      "declined": false,
+      "correct": true,
+      "ms": 3706.9113000761718,
+      "retrieve_ms": 1641.2294000620022
+    },
+    {
+      "q": "How many robots can one Fleet Manager server support?",
+      "kind": "answerable",
+      "answer": "According to the provided documents, one Fleet Manager server supports up to 150 robots.",
+      "declined": false,
+      "correct": true,
+      "ms": 3616.4130999241024,
+      "retrieve_ms": 1652.2128999931738
+    },
+    {
+      "q": "How long is the warranty on R2 batteries?",
+      "kind": "answerable",
+      "answer": "According to the provided documents, R2 batteries are covered by a warranty for 36 months.",
+      "declined": false,
+      "correct": true,
+      "ms": 3888.7198999291286,
+      "retrieve_ms": 1629.9210999859497
+    },
+    {
+      "q": "How often is preventive maintenance required on the R2?",
+      "kind": "answerable",
+      "answer": "Preventive maintenance is required every 2,000 operating hours.",
+      "declined": false,
+      "correct": true,
+      "ms": 3849.363299901597,
+      "retrieve_ms": 1817.4525999929756
+    },
+    {
+      "q": "What is the minimum password length?",
+      "kind": "answerable",
+      "answer": "According to the IT and Security FAQ document ([it_security_faq.md]), passwords for company accounts must be at least 14 characters long.",
+      "declined": false,
+      "correct": true,
+      "ms": 4017.8767000325024,
+      "retrieve_ms": 1420.7842000760138
+    },
+    {
+      "q": "Why are SMS codes not allowed for MFA?",
+      "kind": "answerable",
+      "answer": "According to the IT and Security FAQ ([it_security_faq.md](http://it_security_faq.md)), SMS codes are not allowed as a second factor in multi-factor authentication (MFA) because \u201cSIM-swap attacks can intercept them.\u201d",
+      "declined": false,
+      "correct": true,
+      "ms": 5157.885299879126,
+      "retrieve_ms": 1577.7776999166235
+    },
+    {
+      "q": "How soon must a lost laptop be reported?",
+      "kind": "answerable",
+      "answer": "According to the provided context (it_security_faq.md), a lost or stolen laptop must be reported to the IT helpdesk within **4 hours**.",
+      "declined": false,
+      "correct": true,
+      "ms": 4095.731599954888,
+      "retrieve_ms": 1590.0998999131843
+    },
+    {
+      "q": "How do I report a phishing email?",
+      "kind": "answerable",
+      "answer": "According to the IT Security FAQ, you can report a phishing email by clicking the \u201cReport Phish\u201d button in Gmail. Do not forward the email to anyone.",
+      "declined": false,
+      "correct": true,
+      "ms": 4161.013100063428,
+      "retrieve_ms": 1667.0547000830993
+    },
+    {
+      "q": "Are USB storage drives allowed on company laptops?",
+      "kind": "answerable",
+      "answer": "According to [1] (it_security_faq.md), USB storage drives are blocked on company laptops.",
+      "declined": false,
+      "correct": true,
+      "ms": 4111.963100149296,
+      "retrieve_ms": 1598.3597000595182
+    },
+    {
+      "q": "When was firmware 3.2 released?",
+      "kind": "answerable",
+      "answer": "Firmware 3.2 was released on 2 July 2026.",
+      "declined": false,
+      "correct": true,
+      "ms": 3318.458800087683,
+      "retrieve_ms": 1419.5541000226513
+    },
+    {
+      "q": "Which firmware version introduced towing mode?",
+      "kind": "answerable",
+      "answer": "According to the provided context, **Firmware 3.1** introduced towing mode.",
+      "declined": false,
+      "correct": true,
+      "ms": 2995.2859999611974,
+      "retrieve_ms": 1412.9178998991847
+    },
+    {
+      "q": "How many robots should be upgraded at once?",
+      "kind": "answerable",
+      "answer": "According to the provided text, you should upgrade robots in batches of no more than 10 at a time.",
+      "declined": false,
+      "correct": true,
+      "ms": 3915.867200004868,
+      "retrieve_ms": 1612.3390999855474
+    },
+    {
+      "q": "What is the price of one Halcyon R2 robot?",
+      "kind": "unanswerable",
+      "answer": "The provided context does not contain the price of a Halcyon R2 robot. It only details the technical specifications, warranty information, and employee handbook policies.",
+      "declined": true,
+      "ms": 5191.387800034136,
+      "retrieve_ms": 1977.4252000497654
+    },
+    {
+      "q": "Who is the CEO of Halcyon Robotics?",
+      "kind": "unanswerable",
+      "answer": "The provided context does not contain information about the CEO of Halcyon Robotics. It focuses on technical specifications, employee handbook details, warranty information, and firmware upgrade procedures.",
+      "declined": true,
+      "ms": 4437.767099938355,
+      "retrieve_ms": 1836.1713000340387
+    },
+    {
+      "q": "How many days of paid leave do contract workers get?",
+      "kind": "unanswerable",
+      "answer": "The provided text doesn't detail the paid leave policy for contract workers. It only outlines the leave benefits for full-time employees.",
+      "declined": true,
+      "ms": 4672.852999996394,
+      "retrieve_ms": 1708.6356000509113
+    },
+    {
+      "q": "What is the meal allowance for international travel?",
+      "kind": "unanswerable",
+      "answer": "According to the employee handbook (page 4), the daily meal allowance during business travel is Rs. 2,500 in metro cities and Rs. 1,800 elsewhere.",
+      "declined": false,
+      "ms": 5100.778899970464,
+      "retrieve_ms": 1575.2949999878183
+    },
+    {
+      "q": "When will firmware 3.4 be released?",
+      "kind": "unanswerable",
+      "answer": "The provided context does not contain information about the release date of firmware 3.4. It only details the release notes for firmware versions 3.1, 3.2, and 3.3.",
+      "declined": true,
+      "ms": 4460.570800001733,
+      "retrieve_ms": 1461.8460999336094
+    },
+    {
+      "q": "What is the maximum slope the R2 can climb?",
+      "kind": "unanswerable",
+      "answer": "The provided documents do not specify the maximum slope the R2 can climb.",
+      "declined": true,
+      "ms": 3599.0118000190705,
+      "retrieve_ms": 1657.7376000350341
+    },
+    {
+      "q": "How loud is the R2 in decibels?",
+      "kind": "unanswerable",
+      "answer": "The provided text does not contain information about the R2's noise level in decibels. It focuses on dimensions, payload, speed, safety features, charging, and fleet management.",
+      "declined": true,
+      "ms": 4149.161799927242,
+      "retrieve_ms": 1630.3795999847353
+    },
+    {
+      "q": "How many employees work at the Pune plant?",
+      "kind": "unanswerable",
+      "answer": "The context doesn't state the total number of employees at the Pune plant. It only describes the shifts and work arrangements for employees *within* the plant:\n\n*   Morning shift: 06:00 to 14:00\n*   Evening shift: 14:00 to 22:00\n\nIt specifies that there are employees working fixed shifts in the Pune assembly plant.",
+      "declined": true,
+      "ms": 7278.0772999394685,
+      "retrieve_ms": 1496.1731999646872
+    },
+    {
+      "q": "What is the company dress code?",
+      "kind": "unanswerable",
+      "answer": "The provided documents do not contain information about the company dress code. They focus on IT security policies, file storage, remote work arrangements, and working hours.",
+      "declined": true,
+      "ms": 3496.1332000093535,
+      "retrieve_ms": 1359.2348999809474
+    },
+    {
+      "q": "How much does Halcyon reimburse for a gym membership?",
+      "kind": "unanswerable",
+      "answer": "The provided documents do not contain information about Halcyon's gym reimbursement policy.",
+      "declined": true,
+      "ms": 4332.601899979636,
+      "retrieve_ms": 1843.99459999986
+    },
+    {
+      "q": "How long do password reset links stay valid?",
+      "kind": "unanswerable",
+      "answer": "The provided documents do not contain information about how long password reset links stay valid.",
+      "declined": true,
+      "ms": 3256.587199983187,
+      "retrieve_ms": 1494.8115999577567
+    },
+    {
+      "q": "What is the R2's maximum speed in towing mode?",
+      "kind": "unanswerable",
+      "answer": "According to the provided text, the R2\u2019s maximum payload (towing mode) is 120 kg and its top speed is 1.8 m/s.",
+      "declined": false,
+      "ms": 4755.553300026804,
+      "retrieve_ms": 1852.8205000329763
+    }
+  ]
+}
