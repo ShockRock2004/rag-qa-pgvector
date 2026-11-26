@@ -1,0 +1,21 @@
+HALCYON R2 FIRMWARE RELEASE NOTES
+
+Firmware 3.3 - released 14 October 2026
+- Added opportunity charging: robots can now charge for short periods between tasks.
+- Reduced the time to re-plan a path around a blocked aisle from 2.4 seconds to 0.9 seconds.
+- Fixed a bug where robots could stop at the wrong dock after a Wi-Fi reconnect.
+- Known issue: the speed limit near people is ignored for about 1 second after an emergency stop is released. A fix is planned for 3.3.1. Until then, operators should wait 3 seconds after releasing an emergency stop before confirming on the tablet.
+
+Firmware 3.2 - released 2 July 2026
+- Added support for the second depth camera on R2 units built after March 2026.
+- Fleet Manager can now pause all robots in one zone with a single command.
+- Battery health is now reported to Fleet Manager every 10 minutes instead of every hour.
+- Fixed a memory leak that caused the navigation process to restart after about 9 days of uptime.
+
+Firmware 3.1 - released 19 March 2026
+- Introduced towing mode, which raises the maximum payload to 120 kg when pulling a cart.
+- Improved localisation in long, featureless aisles by using ceiling features from the depth cameras.
+- Removed support for the old D1 docking station. Sites still using D1 docks must stay on firmware 3.0 or upgrade to D2 docks.
+
+Upgrade procedure
+Firmware is installed from Fleet Manager under Settings > Firmware. Upgrade robots in batches of no more than 10 so that the rest of the fleet keeps working. Each robot takes about 12 minutes to upgrade and must be docked with at least 40% battery during the upgrade. Downgrading to an older firmware version requires a ticket to Halcyon support.

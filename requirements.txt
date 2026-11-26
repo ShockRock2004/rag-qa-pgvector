@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers>=5
+langchain-core>=1.0
+langchain-text-splitters
+langchain-community
+langchain-chroma
+langchain-ollama
+pypdf
+docx2txt
+pytest
+# only for tools/make_samples.py
+python-docx
+fpdf2
